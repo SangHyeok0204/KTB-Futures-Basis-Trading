@@ -1,0 +1,7 @@
+# 원자료(KOFEX·금투협·바스켓 채권)는 재배포하지 않는다
+data/
+*.xlsm
+*.xls
+*.xlsx
+*.csv
+.ipynb_checkpoints/
